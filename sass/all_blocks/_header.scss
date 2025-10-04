@@ -1,0 +1,38 @@
+.btn {
+  color: $orange-color;
+  border: 1px solid $orange-color;
+  transition: all 0.5s;
+}
+.btn:hover {
+  color: #fff;
+  background-color: $orange-color;
+  border: 1px solid $orange-color;
+}
+.card-text {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 38.81px;
+  text-align: left;
+  color: #bdbdbd;
+}
+.hero {
+  padding-top: 106px;
+  &__h1 {
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 96px;
+    text-align: left;
+  }
+}
+.card-btn {
+  background-color: $orange-color;
+  border: 2px solid $orange-color;
+  color: #fff;
+  padding: 18px 58px 18px 24px;
+  margin-right: 24px;
+}
+.card-btn:hover {
+  border: 2px solid $orange-color;
+  background-color: #fff;
+  color: $orange-color;
+}

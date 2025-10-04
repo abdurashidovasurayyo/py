@@ -1,0 +1,66 @@
+.first {
+  margin: 200px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url(../../img/Group\ 7.png);
+  background-repeat: no-repeat;
+  max-width: 1440px;
+  width: 100%;
+  &__img {
+    width: 100%;
+    margin: 65px auto;
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+  }
+  &__text {
+    padding-top: 40px;
+    flex-wrap: wrap;
+  }
+}
+.title {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 35.57px;
+  text-align: left;
+  color: $grey-color;
+}
+.text-h2 {
+  font-size: 96px;
+  font-weight: 700;
+  line-height: 96px;
+  text-align: left;
+  color: $black-color;
+  padding: 10px 0;
+}
+.text {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 38.81px;
+  text-align: left;
+  padding-bottom: 10px;
+  width: 540px;
+}
+.small-text {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: $orange-color;
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+.fa-arrow-right {
+  padding-top: 3px;
+}
+.href {
+  text-decoration: none;
+}
+.box-fluid {
+  padding-left: 247px;
+}
+// .box-out {
+//   background-color: #fffaf8;
+//   width: 100%;
+// }
